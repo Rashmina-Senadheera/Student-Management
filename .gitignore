@@ -1,0 +1,78 @@
+# ===================================================================
+# Comprehensive .gitignore for Spring Boot Projects
+# Covers Maven builds and multiple IDEs (IntelliJ, STS, VSCode, NetBeans)
+# ===================================================================
+
+### General ###
+# Log files
+*.log
+logs/
+
+# Specific files to ignore
+HELP.md
+
+### Build & Dependencies ###
+# Maven build output
+target/
+
+# The Maven wrapper jar.
+# Some teams commit this to avoid a download, but it's often ignored.
+.mvn/wrapper/maven-wrapper.jar
+
+# Un-ignore target folders in src, for cases like generated code.
+# Remove these if you don't have this specific project structure.
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+
+### Runtime Files ###
+# Java HotSpot VM error logs
+hs_err_pid*
+replay_pid*
+
+# ===================================================================
+# IDE Specific
+# ===================================================================
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### Spring Tool Suite (STS) / Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+### VS Code ###
+.vscode/
+
+### NetBeans ###
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ===================================================================
+# Sensitive Information - CRITICAL
+# ===================================================================
+# Never commit files with credentials or secrets.
+# Use environment variables or a secure vault in production.
+application-local.properties
+application-dev.properties
+.env
